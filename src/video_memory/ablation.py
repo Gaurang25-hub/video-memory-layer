@@ -51,7 +51,7 @@ def score_notes(test: list, TRACKS: dict) -> dict:
 def ask_qwen_again(split: dict) -> None:
     """Part 2 (GPU): ask Qwen again, only for the questions whose note changed.
 
-    It uses ask_qwen, frames_of, get_video, extract, sub and OUT4 from the Arm 4 session (arms/arm4_test.py),
+    It uses ask_qwen, frames_of, get_video, extract, sub and OUT4 from the Arm 4 session (test.py),
     so it runs only there:  %run -i src/video_memory/ablation.py
     """
     import pandas as pd
