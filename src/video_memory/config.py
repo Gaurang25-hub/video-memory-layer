@@ -22,7 +22,7 @@ ABLATION_QWEN_PATH = RESULTS_DIR / "arm4_ablation_qwen.jsonl"
 SUMMARY_PATH = RESULTS_DIR / "learned_numbers_summary.json"
 ERROR_ANALYSIS_PATH = RESULTS_DIR / "error_analysis_arm4.json"
 
-SEED = 4444          # the split and the bootstrap
+RANDOM_STATE = 4444          # the split and the bootstrap
 N_BOOT = 2000        # bootstrap rounds (whole videos are resampled)
 
 # Grid search for the two leaving chances: 36 pairs around the hand-set 0.02 and 0.5.
