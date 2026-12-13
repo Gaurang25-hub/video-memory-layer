@@ -1,0 +1,48 @@
+{
+ "split": {
+  "seed": 4444,
+  "dev_questions": 276,
+  "test_questions": 274,
+  "dev_videos": 269,
+  "test_videos": 251
+ },
+ "u_arm2": {
+  "u_hat": 0.20583468395461912,
+  "returns": 254,
+  "tries": 1234,
+  "fisher_ci": [
+   0.1832760276279473,
+   0.22839334028129094
+  ],
+  "bootstrap_ci": [
+   0.1724979658258747,
+   0.2447488584474886
+  ]
+ },
+ "u_arm3": {
+  "u_hat": 0.2055,
+  "bootstrap_ci": [
+   0.173,
+   0.2435
+  ]
+ },
+ "best_arm2": {
+  "dev_right": 112,
+  "r_mid": 0.04,
+  "r_edge": 0.35
+ },
+ "best_arm3": {
+  "dev_right": 119,
+  "r_mid": 0.16,
+  "r_edge": 0.5
+ },
+ "fit_all_arm3": {
+  "identity_setting": {
+   "tau": 0.5,
+   "w": 1.5,
+   "rho": 0.1,
+   "kappa": 0.02
+  },
+  "dev_right_7": 120
+ }
+}

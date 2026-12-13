@@ -1,0 +1,554 @@
+{
+ "about": "Every number in the tables of the report, from Gaurang Chauhan's own Colab runs (December 2026).",
+ "table1_all_550_questions": {
+  "arm1_no_note": {
+   "all": 27.6,
+   "count": 0.6
+  },
+  "arm2_note_32_frames": {
+   "all": 50.9,
+   "count": 21.8
+  },
+  "arm3_note_dense": {
+   "all": 49.1,
+   "count": 20.1
+  },
+  "arm2_vs_arm3_mcnemar": {
+   "fixed": 36,
+   "broken": 46,
+   "p": 0.32
+  }
+ },
+ "table2_development_note_accuracy_of_276": {
+  "hand_set": {
+   "r_mid": 0.02,
+   "r_edge": 0.5,
+   "u": 0.05,
+   "dev_right": {
+    "arm2": 110,
+    "arm3": 112
+   }
+  },
+  "learned_u_only": {
+   "arm2": 110,
+   "arm3": 118
+  },
+  "grid_arm2": {
+   "u": 0.2058,
+   "rows_r_mid": {
+    "0.005": [
+     103,
+     107,
+     111,
+     110,
+     106,
+     108
+    ],
+    "0.01": [
+     103,
+     107,
+     111,
+     110,
+     106,
+     108
+    ],
+    "0.02": [
+     103,
+     107,
+     111,
+     110,
+     106,
+     108
+    ],
+    "0.04": [
+     104,
+     108,
+     112,
+     111,
+     107,
+     109
+    ],
+    "0.08": [
+     103,
+     107,
+     111,
+     110,
+     106,
+     108
+    ],
+    "0.16": [
+     100,
+     104,
+     108,
+     107,
+     103,
+     105
+    ]
+   },
+   "best": {
+    "r_mid": 0.04,
+    "r_edge": 0.35,
+    "dev_right": 112
+   }
+  },
+  "grid_arm3": {
+   "u": 0.2055,
+   "rows_r_mid": {
+    "0.005": [
+     105,
+     105,
+     116,
+     118,
+     117,
+     118
+    ],
+    "0.01": [
+     105,
+     105,
+     116,
+     118,
+     117,
+     118
+    ],
+    "0.02": [
+     105,
+     105,
+     116,
+     118,
+     117,
+     118
+    ],
+    "0.04": [
+     105,
+     105,
+     116,
+     118,
+     117,
+     118
+    ],
+    "0.08": [
+     105,
+     105,
+     116,
+     118,
+     117,
+     118
+    ],
+    "0.16": [
+     106,
+     106,
+     117,
+     119,
+     118,
+     119
+    ],
+    "0.32": [
+     97,
+     97,
+     108,
+     110,
+     109,
+     110
+    ],
+    "0.64": [
+     95,
+     95,
+     105,
+     107,
+     106,
+     106
+    ]
+   },
+   "widened": [
+    0.32,
+    0.64
+   ],
+   "best": {
+    "r_mid": 0.16,
+    "r_edge": 0.5,
+    "dev_right": 119
+   }
+  },
+  "r_edge_columns": [
+   0.1,
+   0.2,
+   0.35,
+   0.5,
+   0.7,
+   0.9
+  ],
+  "identity_check_arm3": {
+   "method": "coordinate search, 8 values each, 2 rounds",
+   "3_learned": {
+    "dev": 119,
+    "test": 131
+   },
+   "7_learned": {
+    "dev": 120,
+    "test": 131
+   },
+   "identity_setting": {
+    "tau": 0.5,
+    "w": 1.5,
+    "rho": 0.1,
+    "kappa": 0.02
+   }
+  }
+ },
+ "learning_u": {
+  "arm2": {
+   "gaps": 324,
+   "ended": 254,
+   "never_ended": 70,
+   "videos": 266,
+   "u_hat": "254/1234 = 0.2058",
+   "fisher_95": [
+    0.1833,
+    0.2284
+   ],
+   "bootstrap_95": [
+    0.1725,
+    0.2447
+   ]
+  },
+  "arm3": {
+   "gaps": 331,
+   "ended": 261,
+   "never_ended": 70,
+   "u_hat_per_32_frame_step": 0.2055,
+   "bootstrap_95": [
+    0.173,
+    0.2435
+   ]
+  }
+ },
+ "split": {
+  "seed": 4444,
+  "development": {
+   "questions": 276,
+   "videos": 269,
+   "count": 87,
+   "exist": 110,
+   "blocked_or_left": 67,
+   "same_one": 12
+  },
+  "test": {
+   "questions": 274,
+   "videos": 251,
+   "count": 87,
+   "exist": 109,
+   "blocked_or_left": 67,
+   "same_one": 11
+  }
+ },
+ "table5_test_half_274_questions_qwen_accuracy_percent": {
+  "arm1": {
+   "all": 29.9,
+   "wilson_95": [
+    24.8,
+    35.6
+   ],
+   "count": 1.1,
+   "exist": 45.9,
+   "blocked_or_left": 38.8,
+   "same_one": 45.5
+  },
+  "arm2": {
+   "all": 52.2,
+   "wilson_95": [
+    46.3,
+    58.0
+   ],
+   "count": 21.8,
+   "exist": 70.6,
+   "blocked_or_left": 61.2,
+   "same_one": 54.5
+  },
+  "arm3": {
+   "all": 50.0,
+   "wilson_95": [
+    44.1,
+    55.9
+   ],
+   "count": 18.4,
+   "exist": 69.7,
+   "blocked_or_left": 58.2,
+   "same_one": 54.5
+  },
+  "arm4": {
+   "all": 52.9,
+   "wilson_95": [
+    47.0,
+    58.7
+   ],
+   "count": 23.0,
+   "exist": 70.6,
+   "blocked_or_left": 62.7,
+   "same_one": 54.5
+  },
+  "mcnemar_exact": {
+   "arm3_to_arm4": {
+    "fixed": 10,
+    "broken": 2,
+    "p": 0.0386
+   },
+   "arm2_to_arm4": {
+    "fixed": 21,
+    "broken": 19,
+    "p": 0.875
+   },
+   "arm1_to_arm4": {
+    "fixed": 80,
+    "broken": 17,
+    "p": 6e-11
+   }
+  }
+ },
+ "table6_ablation_test_half": {
+  "notes_right_of_274": {
+   "arm2": {
+    "full": 132,
+    "no colour": [
+     132,
+     80,
+     0,
+     0,
+     1.0
+    ],
+    "no position check": [
+     136,
+     112,
+     4,
+     0,
+     0.12
+    ],
+    "no backward look": [
+     133,
+     133,
+     4,
+     3,
+     1.0
+    ]
+   },
+   "arm3": {
+    "full": 131,
+    "no colour": [
+     130,
+     80,
+     2,
+     3,
+     1.0
+    ],
+    "no position check": [
+     133,
+     130,
+     3,
+     1,
+     0.62
+    ],
+    "no backward look": [
+     129,
+     127,
+     2,
+     4,
+     0.69
+    ]
+   },
+   "columns": [
+    "notes right",
+    "notes changed",
+    "fixed",
+    "broken",
+    "McNemar p"
+   ]
+  },
+  "qwen_with_dense_notes": {
+   "full": 145,
+   "no colour": {
+    "right": 143,
+    "notes_changed": 80,
+    "fixed": 2,
+    "broken": 4,
+    "p": 0.69
+   },
+   "no position check": {
+    "right": 147,
+    "notes_changed": 130,
+    "fixed": 3,
+    "broken": 1,
+    "p": 0.63
+   },
+   "no backward look": {
+    "right": 144,
+    "notes_changed": 127,
+    "fixed": 2,
+    "broken": 3,
+    "p": 1.0
+   },
+   "determinism_check": "5 unchanged questions asked again: all 5 answers identical"
+  }
+ },
+ "table7_runs": [
+  {
+   "run": "Arm 1: Qwen, no note",
+   "questions": 550,
+   "hardware": "GPU",
+   "minutes": "76"
+  },
+  {
+   "run": "Arm 2: tracking (Grounding DINO + SAM 2), then Qwen",
+   "questions": 550,
+   "hardware": "GPU",
+   "minutes": "173 + 77"
+  },
+  {
+   "run": "Arm 3: dense tracking, then Qwen",
+   "questions": 550,
+   "hardware": "GPU",
+   "minutes": "120 + 71"
+  },
+  {
+   "run": "Split, u, grid, identity check, note ablation, errors",
+   "questions": "276 / 274",
+   "hardware": "CPU",
+   "minutes": "seconds to minutes"
+  },
+  {
+   "run": "Arm 4: Qwen with the learned notes",
+   "questions": "274 (test)",
+   "hardware": "GPU",
+   "minutes": "40"
+  },
+  {
+   "run": "Ablation with Qwen (337 changed notes + 5 checks)",
+   "questions": "274 (test)",
+   "hardware": "GPU",
+   "minutes": "46"
+  }
+ ],
+ "table8_where_the_129_wrong_arm4_answers_broke_first": {
+  "sam2_lost_it_but_note_events_do_not_match_key": 62,
+  "sam2_never_lost_the_object": 55,
+  "note_right_but_qwen_did_not_follow": 11,
+  "no_note": 1,
+  "right_answers": {
+   "total": 145,
+   "note_right_too": 120,
+   "without_the_note_being_right": 25
+  }
+ },
+ "error_analysis_counting_87_questions": {
+  "answer_key": {
+   "2": 38,
+   "3": 27,
+   "4": 11,
+   "5 or more": 11
+  },
+  "note": {
+   "silent_fewer_than_2": 43,
+   "too_low": 14,
+   "exact": 20,
+   "too_high": 10
+  },
+  "qwen_answers_0_or_1": 43,
+  "qwen_repeats_the_notes_count": "40 of 44"
+ },
+ "error_analysis_subsets_percent_right_qwen_and_note": {
+  "brightness_thirds": {
+   "low": [
+    49.5,
+    44.0
+   ],
+   "middle": [
+    54.9,
+    49.5
+   ],
+   "high": [
+    54.3,
+    50.0
+   ]
+  },
+  "size_thirds": {
+   "small": [
+    64.8,
+    63.7
+   ],
+   "middle": [
+    48.4,
+    47.3
+   ],
+   "large": [
+    45.7,
+    32.6
+   ]
+  },
+  "seen_before_first_hide_in_32_frame_steps": {
+   "never_lost_n114": [
+    49.1,
+    34.2
+   ],
+   "under_1": [
+    68.8,
+    81.2
+   ],
+   "1_to_4": [
+    51.3,
+    53.8
+   ],
+   "5_or_more": [
+    55.3,
+    56.3
+   ]
+  }
+ },
+ "black_cloth_example": {
+  "frames": 111,
+  "seconds": 26.3,
+  "dips_below_50_percent_visible": [
+   [
+    3.3,
+    3
+   ],
+   [
+    5.8,
+    2
+   ],
+   [
+    14.0,
+    2
+   ],
+   [
+    16.5,
+    1
+   ]
+  ],
+  "shallow_dips_50_to_80_percent": [
+   [
+    2.5,
+    3
+   ],
+   [
+    11.0,
+    1
+   ],
+   [
+    15.7,
+    1
+   ],
+   [
+    16.3,
+    1
+   ],
+   [
+    16.7,
+    2
+   ],
+   [
+    22.2,
+    3
+   ]
+  ],
+  "note_counts_partly_hidden": 2,
+  "answer_key": "5 or more"
+ }
+}
