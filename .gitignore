@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+# never commit: videos, model weights, tokens
+videos/
+*.mp4
+*.pt
+*.safetensors
+.env
