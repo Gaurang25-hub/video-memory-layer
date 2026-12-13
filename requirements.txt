@@ -1,0 +1,12 @@
+# CPU steps: split, development, ablation (part 1), error_analysis
+numpy
+pandas
+scipy
+
+# GPU step: test.py (Google Colab, one NVIDIA L4)
+torch==2.11.*
+transformers==5.25.1
+accelerate
+huggingface_hub
+opencv-python-headless
+pillow
