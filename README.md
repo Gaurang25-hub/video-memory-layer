@@ -18,7 +18,6 @@ the backward pass revises the gap, and the mean over the gap gives the verdict i
 
 **Step through both figures with a slider:** https://gaurang25-hub.github.io/video-memory-layer/
 
-The full write-up is in [`reports/video_memory_layer_report.pdf`](reports/video_memory_layer_report.pdf).
 
 ## How One Question Is Answered
 
@@ -93,7 +92,6 @@ video-memory-layer/
 │       ├── test.py           Arm 4 on the test half: Wilson intervals and McNemar's tests
 │       └── error_analysis.py where each wrong Arm 4 answer broke first
 └── reports/
-    ├── video_memory_layer_report.pdf
     ├── figures/
     └── results/
 ```
@@ -124,7 +122,7 @@ as baselines, and everything from the development/test split onward is new.
 
 ## Acknowledgements
 
-This project builds on open work by others; full references are in the report.
+This project builds on open work by others.
 
 - [TOC-Bench](https://github.com/cjzcjz666/toc_bench): the benchmark, its prompts and its answer key
 - [Grounding DINO](https://github.com/IDEA-Research/GroundingDINO): finds the object named in the question
