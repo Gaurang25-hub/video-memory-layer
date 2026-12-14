@@ -102,6 +102,7 @@ video-memory-layer/
 pip install -r requirements.txt
 export PYTHONPATH=src
 export TOC_RES=/path/to/results      # the saved tracks and notes of Arms 2 and 3
+export TOC_KEY=/path/to/toc_bench/answer_final.json   # from the TOC-Bench repository
 python -m video_memory.split
 python -m video_memory.development
 python -m video_memory.ablation
@@ -110,7 +111,7 @@ python -m video_memory.error_analysis   # needs arm4.jsonl from test.py
 
 `test.py` runs on Google Colab with one NVIDIA L4 (about 40 minutes); its cells are marked with `# %%`.
 Run from the saved tracks, `split`, `development` and the CPU part of `ablation` reproduce the numbers in the
-report. Arms 1 to 3 (tracking and the first notes) were built for an earlier course project; here they serve
+report. The saved tracks (about 22 MB) are not in this repository; they are available on request. Arms 1 to 3 (tracking and the first notes) were built for an earlier course project; here they serve
 as baselines, and everything from the development/test split onward is new.
 
 ## Data and Models
