@@ -134,7 +134,7 @@ This project builds on open work by others.
 I come from a mathematics background. The idea, the method, the mathematics and the experiments are my design, and
 I ran every experiment myself.
 
-The implementation is heavily AI-assisted: I described what each step should do, and Claude (Anthropic) wrote the
+The implementation (the code that carries out my method) is AI-assisted: I described what each step should do, and Claude (Anthropic) wrote the
 code from my descriptions and debugged it with me. The two animations and the interactive page were made the same
 way, from my description of what they should show.
 
