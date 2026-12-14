@@ -1,6 +1,6 @@
 # Learning What to Remember: A Probability-Based Memory for Video Language Models
 
-CSC 4444 Artificial Intelligence, final project. Gaurang Chauhan, Louisiana State University, December 2026.
+Gaurang Chauhan, Louisiana State University, December 2026.
 
 Video language models often lose track of an object once it is hidden. This project gives an unchanged
 open-source model a memory: a tracker follows the object, and a probability-based memory layer writes a short
@@ -18,7 +18,7 @@ the backward pass revises the gap, and the mean over the gap gives the verdict i
 
 **Step through both figures with a slider:** https://gaurang25-hub.github.io/video-memory-layer/
 
-The full write-up is in [`reports/CSC4444_report.pdf`](reports/CSC4444_report.pdf).
+The full write-up is in [`reports/video_memory_layer_report.pdf`](reports/video_memory_layer_report.pdf).
 
 ## How One Question Is Answered
 
@@ -93,7 +93,7 @@ video-memory-layer/
 │       ├── test.py           Arm 4 on the test half: Wilson intervals and McNemar's tests
 │       └── error_analysis.py where each wrong Arm 4 answer broke first
 └── reports/
-    ├── CSC4444_report.pdf
+    ├── video_memory_layer_report.pdf
     ├── figures/
     └── results/
 ```
@@ -140,8 +140,7 @@ The implementation is heavily AI-assisted: I described what each step should do,
 code from my descriptions and debugged it with me. The two animations and the interactive page were made the same
 way, from my description of what they should show.
 
-The layout of the code (a `src/` package, `config.py`, a split with a leakage check, small documented functions
-with a `main()`) follows my earlier project, [softball-xrv](https://github.com/Gaurang25-hub/softball-xrv).
+My earlier project, [softball-xrv](https://github.com/Gaurang25-hub/softball-xrv), served as my reference for the coding style.
 
 ## Disclosure
 
