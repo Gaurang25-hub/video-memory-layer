@@ -131,11 +131,17 @@ This project builds on open work by others; full references are in the report.
 - [SAM 2](https://github.com/facebookresearch/sam2): follows the object through the video
 - [Qwen2.5-VL-7B-Instruct](https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct): the video language model that answers
 
-## AI Use
+## Code and AI Use
 
-The method, the mathematics and the experiments are my design, and I ran every experiment myself. The code was
-written with Claude (Anthropic) from that design.
-The two animations and the interactive page were made with Claude from my description of what they should show.
+I come from a mathematics background. The idea, the method, the mathematics and the experiments are my design, and
+I ran every experiment myself.
+
+The implementation is heavily AI-assisted: I described what each step should do, and Claude (Anthropic) wrote the
+code from my descriptions and debugged it with me. The two animations and the interactive page were made the same
+way, from my description of what they should show.
+
+The layout of the code (a `src/` package, `config.py`, a split with a leakage check, small documented functions
+with a `main()`) follows my earlier project, [softball-xrv](https://github.com/Gaurang25-hub/softball-xrv).
 
 ## Disclosure
 
