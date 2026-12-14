@@ -140,7 +140,7 @@ The implementation is heavily AI-assisted: I described what each step should do,
 code from my descriptions and debugged it with me. The two animations and the interactive page were made the same
 way, from my description of what they should show.
 
-My earlier project, [softball-xrv](https://github.com/Gaurang25-hub/softball-xrv), served as my reference for the coding style.
+My earlier project, [softball-xrv](https://github.com/Gaurang25-hub/softball-xrv), also helped me with the coding: I used it as my reference.
 
 ## Disclosure
 
